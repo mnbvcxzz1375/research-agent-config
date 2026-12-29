@@ -1,0 +1,9 @@
+# Replace the host, user and file paths locally before including this file.
+Host windows-tailscale
+    HostName windows-node.example.invalid
+    User WINDOWS_ACCOUNT
+    IdentityFile ~/.ssh/REPLACE_WITH_LOCAL_KEY_PATH
+    IdentitiesOnly yes
+    UserKnownHostsFile ~/.ssh/REPLACE_WITH_VERIFIED_HOST_KEYS
+    StrictHostKeyChecking yes
+    ForwardAgent no
